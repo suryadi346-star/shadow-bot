@@ -21,7 +21,7 @@ dependencies = [
     "aiohttp>=3.14.1",
     "aiofiles>=25.1.0",
     "rank_bm25>=0.2.2",
-    "sqlite-utils>=3.39",
+    "sqlite-utils>=4.0",
 ]
 
 # Optional deps — tidak wajib untuk Termux
